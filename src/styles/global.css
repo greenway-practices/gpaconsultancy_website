@@ -7216,3 +7216,112 @@ body{-webkit-text-size-adjust:100%;text-rendering:optimizeLegibility}
   }
   .gpa-crisp-left-artwork{position:absolute !important}
 }
+
+
+/* Healthcare software platform showcase — official supplied logo assets */
+.gpa-platforms-showcase{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  padding:86px 0 82px !important;
+  border-top:1px solid #e5eff1 !important;
+  border-bottom:1px solid #e5eff1;
+  background:
+    radial-gradient(ellipse at 8% 20%,rgba(20,184,166,.075),transparent 34%),
+    radial-gradient(ellipse at 92% 82%,rgba(20,121,184,.06),transparent 32%),
+    linear-gradient(180deg,#f7fbfc 0%,#f1f8f9 100%) !important;
+}
+.gpa-platforms-showcase:before,
+.gpa-platforms-showcase:after{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  width:300px;height:300px;border:1px solid rgba(16,185,129,.10);
+  border-radius:50%;pointer-events:none;
+}
+.gpa-platforms-showcase:before{top:-205px;left:-125px;box-shadow:0 0 0 24px rgba(16,185,129,.025),0 0 0 50px rgba(16,185,129,.02)}
+.gpa-platforms-showcase:after{right:-175px;bottom:-225px;box-shadow:0 0 0 26px rgba(20,121,184,.025)}
+.gpa-platforms-showcase .gpa-platforms-heading{max-width:780px;margin-bottom:42px}
+.gpa-platforms-showcase .gpa-platforms-heading .eyebrow{color:#078f84;font-weight:850;letter-spacing:.13em}
+.gpa-platforms-showcase .gpa-platforms-heading h2{font-size:clamp(32px,4vw,46px);color:#092b45;letter-spacing:-.045em}
+.gpa-platforms-showcase .gpa-platforms-heading p{color:#627987;font-size:16px}
+.gpa-platforms-logo-grid{
+  display:grid !important;
+  grid-template-columns:repeat(3,minmax(0,1fr)) !important;
+  gap:18px !important;
+}
+.gpa-platform-logo-card{
+  position:relative;display:flex;flex-direction:column;align-items:stretch;
+  min-width:0;min-height:156px;padding:12px;
+  border:1px solid #dce9ec;border-radius:18px;
+  background:rgba(255,255,255,.92);
+  box-shadow:0 7px 22px rgba(7,43,69,.045);
+  overflow:hidden;
+  transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;
+}
+.gpa-platform-logo-card:before{
+  content:"";position:absolute;inset:0 0 auto;height:3px;
+  background:linear-gradient(90deg,#10bda5,#1479b8);
+  opacity:.8;
+}
+.gpa-platform-logo-card:hover{
+  transform:translateY(-5px);border-color:#9bdcd2;
+  box-shadow:0 16px 32px rgba(7,43,69,.10);
+}
+.gpa-platform-logo-stage{
+  display:flex;align-items:center;justify-content:center;
+  width:100%;height:91px;padding:15px 18px;
+  border:1px solid #edf2f3;border-radius:12px;
+  background:#fff;
+}
+.gpa-platform-logo-stage img{
+  display:block;width:auto;height:auto;max-width:100%;max-height:62px;
+  object-fit:contain;filter:none;opacity:1;
+}
+.gpa-platform-logo-epic img{max-width:140px;max-height:58px}
+.gpa-platform-logo-athenahealth img{max-width:190px;max-height:48px}
+.gpa-platform-logo-advancedmd img{max-width:210px;max-height:60px}
+.gpa-platform-logo-zanda img{max-width:185px;max-height:60px}
+.gpa-platform-logo-eclinicalworks img{max-width:175px;max-height:58px}
+.gpa-platform-logo-therapynotes img{max-width:190px;max-height:58px}
+.gpa-platform-logo-caption{
+  display:flex;flex-direction:column;gap:3px;min-width:0;
+  padding:12px 8px 3px;text-align:left;
+}
+.gpa-platform-logo-caption strong{
+  color:#092b45;font-size:14px;line-height:1.2;font-weight:800;letter-spacing:-.02em;
+}
+.gpa-platform-logo-caption span{color:#82939b;font-size:10px;line-height:1.35}
+.gpa-platform-logo-accent{
+  position:absolute;right:18px;bottom:19px;display:grid;place-items:center;
+  width:27px;height:27px;border-radius:50%;
+  color:#0ba991;background:#e9faf6;opacity:0;transform:translate(-3px,3px);
+  transition:opacity .2s ease,transform .2s ease;
+}
+.gpa-platform-logo-card:hover .gpa-platform-logo-accent{opacity:1;transform:translate(0,0)}
+.gpa-platforms-showcase .gpa-platforms-disclaimer{margin-top:27px;color:#82949b;font-size:10px}
+@media(max-width:1050px){
+  .gpa-platforms-logo-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important}
+  .gpa-platform-logo-card{min-height:150px;padding:10px}
+  .gpa-platform-logo-stage{height:82px;padding:12px}
+}
+@media(max-width:780px){
+  .gpa-platforms-showcase{padding:66px 0 62px!important}
+  .gpa-platforms-logo-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:13px!important}
+  .gpa-platforms-showcase .gpa-platforms-heading{margin-bottom:30px}
+  .gpa-platform-logo-card{min-height:144px}
+  .gpa-platform-logo-stage{height:80px}
+}
+@media(max-width:420px){
+  .gpa-platforms-logo-grid{gap:10px!important}
+  .gpa-platform-logo-card{padding:8px;min-height:130px;border-radius:14px}
+  .gpa-platform-logo-stage{height:70px;padding:9px;border-radius:9px}
+  .gpa-platform-logo-stage img{max-height:52px}
+  .gpa-platform-logo-caption{padding:9px 5px 2px}
+  .gpa-platform-logo-caption strong{font-size:12px}
+  .gpa-platform-logo-caption span{font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){
+  .gpa-platform-logo-card,.gpa-platform-logo-accent{transition:none}
+  .gpa-platform-logo-card:hover{transform:none}
+}

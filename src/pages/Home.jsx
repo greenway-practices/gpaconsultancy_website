@@ -21,6 +21,12 @@ import { submitGPAForm } from '../utils/formSubmit';
 import googleLogo from '../assets/branding/trust/google.webp';
 import trustpilotLogo from '../assets/branding/trust/trustpilot.webp';
 import hipaaLogo from '../assets/branding/trust/hipaa.webp';
+import epicPlatformLogo from '../assets/branding/platform-logos/epic.png';
+import athenaPlatformLogo from '../assets/branding/platform-logos/athenahealth.png';
+import ecwPlatformLogo from '../assets/branding/platform-logos/eclinicalworks.png';
+import advancedMDPlatformLogo from '../assets/branding/platform-logos/advancedmd.png';
+import zandaPlatformLogo from '../assets/branding/platform-logos/zanda.png';
+import therapyNotesPlatformLogo from '../assets/branding/platform-logos/therapynotes.png';
 import dashboard from '../assets/images/dashboard-visual.svg';
 import RevenueSavingsCalculator from '../components/RevenueSavingsCalculator';
 
@@ -320,30 +326,32 @@ export default function Home() {
 
 
 
-      <section className="section gpa-platforms-section" aria-labelledby="gpa-platforms-title">
+      <section className="section gpa-platforms-section gpa-platforms-showcase" aria-labelledby="gpa-platforms-title">
         <div className="container">
           <Reveal className="gpa-platforms-heading">
             <span className="eyebrow">HEALTHCARE TECHNOLOGY</span>
             <h2 id="gpa-platforms-title">Healthcare Software Platforms</h2>
             <p>We recognize the software environments used across today’s healthcare practices.</p>
           </Reveal>
-          <div className="gpa-platforms-grid" aria-label="Healthcare software platforms">
+          <div className="gpa-platforms-grid gpa-platforms-logo-grid" aria-label="Healthcare software platforms">
             {[
-              { name: 'Epic', style: 'epic', note: 'Electronic Health Records' },
-              { name: 'eClinicalWorks', style: 'ecw', note: 'Practice & Clinical Systems' },
-              { name: 'AdvancedMD', style: 'advancedmd', note: 'Practice Management' },
-              { name: 'athenahealth', style: 'athena', note: 'Healthcare Technology' },
-              { name: 'TherapyNotes', style: 'therapy', note: 'Behavioral Health Software' },
-              { name: 'Zanda', style: 'zanda', note: 'Practice Management' },
+              { name: 'Epic', logo: epicPlatformLogo, type: 'Electronic Health Record' },
+              { name: 'eClinicalWorks', logo: ecwPlatformLogo, type: 'Practice & Clinical Systems' },
+              { name: 'AdvancedMD', logo: advancedMDPlatformLogo, type: 'Practice Management' },
+              { name: 'athenahealth', logo: athenaPlatformLogo, type: 'Healthcare Technology' },
+              { name: 'TherapyNotes', logo: therapyNotesPlatformLogo, type: 'Behavioral Health Software' },
+              { name: 'Zanda', logo: zandaPlatformLogo, type: 'Practice Management' },
             ].map((platform, index) => (
-              <Reveal key={platform.name} delay={index * 55}>
-                <article className={`gpa-platform-card gpa-platform-${platform.style}`}>
-                  <span className="gpa-platform-mark" aria-hidden="true">{platform.name === 'Epic' ? 'e' : platform.name === 'eClinicalWorks' ? 'eCW' : platform.name === 'AdvancedMD' ? 'A' : platform.name === 'athenahealth' ? 'a' : platform.name === 'TherapyNotes' ? 'T' : 'Z'}</span>
-                  <div className="gpa-platform-wording">
-                    <strong>{platform.name}</strong>
-                    <small>{platform.note}</small>
+              <Reveal key={platform.name} delay={index * 45}>
+                <article className="gpa-platform-logo-card">
+                  <div className={`gpa-platform-logo-stage gpa-platform-logo-${platform.name.toLowerCase().replace(/[^a-z]/g, '')}`}>
+                    <img src={platform.logo} alt={`${platform.name} logo`} loading="lazy" />
                   </div>
-                  <span className="gpa-platform-spark" aria-hidden="true">✦</span>
+                  <div className="gpa-platform-logo-caption">
+                    <strong>{platform.name}</strong>
+                    <span>{platform.type}</span>
+                  </div>
+                  <span className="gpa-platform-logo-accent" aria-hidden="true"><ArrowUpRight size={17} /></span>
                 </article>
               </Reveal>
             ))}
