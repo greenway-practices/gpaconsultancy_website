@@ -1,0 +1,9 @@
+GPA Consultancy Blog implementation
+- Main blog index: /blog
+- Individual article URLs: /blog/<article-slug>
+- Initial listing: 12 cards
+- Read More: appends 6 cards per click until all 26 articles are shown
+- Includes category filters, article search, related article links, SEO metadata and sitemap URLs
+- Legacy /resources route redirects to /blog
+- Header and footer blog navigation updated
+- Direct deep links are supported by the existing SPA rewrites in Vercel, Apache and _redirects

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 700" role="img" aria-labelledby="title desc">
+<title id="title">GPA Consultancy healthcare revenue operations visual</title>
+<desc id="desc">Original vector illustration of a healthcare professional surrounded by revenue-cycle workflow cards.</desc>
+<defs>
+  <linearGradient id="halo" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#18C9A5"/><stop offset="1" stop-color="#38C6D9"/></linearGradient>
+  <linearGradient id="coat" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#E8F7FA"/></linearGradient>
+  <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F5C8AA"/><stop offset="1" stop-color="#D99B7B"/></linearGradient>
+  <linearGradient id="navy" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#062C4E"/><stop offset="1" stop-color="#001E3E"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="22" stdDeviation="22" flood-color="#001E3E" flood-opacity=".18"/></filter>
+  <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<circle cx="500" cy="330" r="250" fill="#E7FAF6"/>
+<circle cx="500" cy="330" r="214" fill="none" stroke="url(#halo)" stroke-width="54" stroke-dasharray="330 85 190 70" opacity=".95"/>
+<circle cx="500" cy="330" r="275" fill="none" stroke="#38C6D9" stroke-opacity=".18" stroke-width="2" stroke-dasharray="5 12"/>
+<path d="M230 540C325 445 338 410 364 344" fill="none" stroke="#18C9A5" stroke-width="2" stroke-opacity=".25" stroke-dasharray="5 9"/>
+<path d="M675 140C625 190 614 217 603 267" fill="none" stroke="#38C6D9" stroke-width="2" stroke-opacity=".25" stroke-dasharray="5 9"/>
+<g filter="url(#shadow)">
+  <rect x="56" y="105" width="190" height="96" rx="20" fill="#fff" stroke="#BFEDE5"/>
+  <circle cx="91" cy="153" r="24" fill="#E3FAF5"/><path d="M80 153h22M91 142v22" stroke="#0D9488" stroke-width="4" stroke-linecap="round"/>
+  <text x="127" y="143" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#5C7488">REVENUE CYCLE</text>
+  <text x="127" y="164" font-family="Arial,sans-serif" font-size="17" font-weight="800" fill="#001E3E">Connected</text>
+  <rect x="127" y="174" width="70" height="5" rx="3" fill="#18C9A5"/>
+</g>
+<g filter="url(#shadow)">
+  <rect x="555" y="95" width="170" height="88" rx="20" fill="url(#navy)"/>
+  <text x="579" y="128" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#8DDDCF">CLAIMS WORKFLOW</text>
+  <text x="579" y="151" font-family="Arial,sans-serif" font-size="17" font-weight="800" fill="#fff">Visible</text>
+  <circle cx="687" cy="137" r="19" fill="#18C9A5"/><path d="m679 137 6 6 11-14" fill="none" stroke="#001E3E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g filter="url(#shadow)">
+  <rect x="510" y="552" width="214" height="96" rx="20" fill="#fff" stroke="#D7E7ED"/>
+  <text x="535" y="585" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#5C7488">REPORTING &amp; ANALYTICS</text>
+  <text x="535" y="609" font-family="Arial,sans-serif" font-size="17" font-weight="800" fill="#001E3E">Actionable</text>
+  <path d="M645 618h42" stroke="#18C9A5" stroke-width="5" stroke-linecap="round"/>
+  <path d="M645 629h28" stroke="#38C6D9" stroke-width="5" stroke-linecap="round"/>
+</g>
+<!-- professional -->
+<g>
+  <path d="M426 176c-24-18-28-55-5-79 24-25 69-28 97-7 31 24 35 70 7 96-28 26-72 15-99-10z" fill="#4B2D24"/>
+  <ellipse cx="477" cy="179" rx="65" ry="78" fill="url(#skin)"/>
+  <path d="M414 166c-3-48 31-76 72-74 39 2 65 27 66 65-22-18-47-28-75-27-22 1-42 14-63 36z" fill="#4B2D24"/>
+  <circle cx="454" cy="181" r="5" fill="#001E3E"/><circle cx="503" cy="181" r="5" fill="#001E3E"/>
+  <path d="M463 211c10 7 22 7 31-1" fill="none" stroke="#9D5E50" stroke-width="3" stroke-linecap="round"/>
+  <path d="M442 154h-18" stroke="#001E3E" stroke-width="5" stroke-linecap="round"/><path d="M522 154h18" stroke="#001E3E" stroke-width="5" stroke-linecap="round"/>
+  <path d="M424 155h31v17h-31zM513 155h31v17h-31z" fill="none" stroke="#001E3E" stroke-width="4"/>
+  <path d="M473 226v20" stroke="#9D5E50" stroke-width="4" stroke-linecap="round"/>
+  <path d="M365 355c25-77 68-111 111-111 50 0 94 38 119 111l-21 240H387z" fill="url(#coat)" stroke="#D2E7EC" stroke-width="3"/>
+  <path d="M444 253l33 49 34-49 24 28-57 91-57-91z" fill="#18C9A5" opacity=".92"/>
+  <path d="M477 302v222" stroke="#0D9488" stroke-width="3" opacity=".35"/>
+  <path d="M421 365c-23 45-27 88-18 129M534 365c23 45 27 88 18 129" fill="none" stroke="#D2E7EC" stroke-width="12" stroke-linecap="round"/>
+  <path d="M454 333c-33 42-43 84-29 124 12 33 30 50 52 56" fill="none" stroke="#0D9488" stroke-width="4"/>
+  <circle cx="477" cy="520" r="20" fill="#F5FAFD" stroke="#0D9488" stroke-width="4"/><path d="M465 520h24M477 508v24" stroke="#0D9488" stroke-width="4" stroke-linecap="round"/>
+  <path d="M392 588c40-25 93-34 145-22" fill="none" stroke="#BFD9E2" stroke-width="18" stroke-linecap="round"/>
+</g>
+<g filter="url(#shadow)">
+  <rect x="105" y="470" width="218" height="98" rx="20" fill="#fff" stroke="#D7E7ED"/>
+  <circle cx="139" cy="519" r="23" fill="#E3FAF5"/><path d="M128 519h22M139 508v22" stroke="#0D9488" stroke-width="4" stroke-linecap="round"/>
+  <text x="174" y="509" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#5C7488">CREDENTIALING</text>
+  <text x="174" y="533" font-family="Arial,sans-serif" font-size="16" font-weight="800" fill="#001E3E">Provider-ready</text>
+</g>
+</svg>

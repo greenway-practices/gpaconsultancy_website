@@ -1,0 +1,18 @@
+Options -MultiViews
+DirectoryIndex index.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Never rewrite real files or real directories.
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # React Router fallback: /about-gpa, /services/*, etc.
+  RewriteRule ^ index.html [L]
+</IfModule>
+
+# Fallback for Apache configurations where mod_rewrite is unavailable.
+ErrorDocument 404 /index.html

@@ -1,0 +1,4 @@
+import { ArrowUpRight } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { services } from '../data/siteData';
+export default function MegaMenu({onClose}){return <div className="mega-menu"><div className="mega-intro"><span className="eyebrow">SOLUTIONS</span><h3>One connected revenue cycle.</h3><p>From front-end accuracy to A/R recovery, GPA keeps the workflow visible and accountable.</p><Link to="/services" className="text-link">Explore All Solutions <ArrowUpRight size={16}/></Link></div><div className="mega-services">{services.slice(0,10).map(s=>{const Icon=s.icon;return <Link className="mega-service" key={s.slug} to={`/services/${s.slug}`}><span className="icon-tile"><Icon/></span><span><b>{s.title}</b><small>{s.desc}</small></span><ArrowUpRight className="mega-arrow"/></Link>})}</div></div>}

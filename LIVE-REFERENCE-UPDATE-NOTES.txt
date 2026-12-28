@@ -1,0 +1,14 @@
+GPA Consultancy website update
+
+Updated in this package:
+- Rebuilt all 16 /specialties/:slug detail pages to follow the supplied live-page reference screenshots.
+- Added specialty-specific hero headings/descriptions and workflow pressure-point / coordination content for all 16 pages.
+- Matched the live page section sequence: dark hero with specialty icon panel, practice-specific considerations, four-step operating approach, connected RCM support, four FAQ cards, and the existing shared CTA/footer.
+- Wired each specialty page's FAQ content into its FAQ structured data.
+- Increased header and footer GPA logo display sizes.
+- Verified the 16 specialty icon image assets, 16 specialty routes in the sitemap, and homepage/specialty-directory link patterns in source.
+
+Important validation note:
+- The supplied ZIP archive passed integrity testing.
+- A production build could not be run in this environment because dependencies were not installed in the archive and npm install timed out. Run `npm install` and `npm run build` locally before deployment.
+- No production/live website files were changed by this package.
