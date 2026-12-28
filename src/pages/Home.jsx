@@ -21,12 +21,16 @@ import { submitGPAForm } from '../utils/formSubmit';
 import googleLogo from '../assets/branding/trust/google.webp';
 import trustpilotLogo from '../assets/branding/trust/trustpilot.webp';
 import hipaaLogo from '../assets/branding/trust/hipaa.webp';
-import epicPlatformLogo from '../assets/branding/platform-logos/epic.png';
-import athenaPlatformLogo from '../assets/branding/platform-logos/athenahealth.png';
-import ecwPlatformLogo from '../assets/branding/platform-logos/eclinicalworks.png';
-import advancedMDPlatformLogo from '../assets/branding/platform-logos/advancedmd.png';
-import zandaPlatformLogo from '../assets/branding/platform-logos/zanda.png';
-import therapyNotesPlatformLogo from '../assets/branding/platform-logos/therapynotes.png';
+import epicPlatformLogo from '../assets/branding/platform-logos/epic.webp';
+import athenaPlatformLogo from '../assets/branding/platform-logos/athenahealth.webp';
+import ecwPlatformLogo from '../assets/branding/platform-logos/eclinicalworks.webp';
+import advancedMDPlatformLogo from '../assets/branding/platform-logos/advancedmd.webp';
+import zandaPlatformLogo from '../assets/branding/platform-logos/zanda.webp';
+import therapyNotesPlatformLogo from '../assets/branding/platform-logos/therapynotes.webp';
+import officeAllyPlatformLogo from '../assets/branding/platform-logos/officeally.webp';
+import cernerPlatformLogo from '../assets/branding/platform-logos/cerner.webp';
+import kareoPlatformLogo from '../assets/branding/platform-logos/kareo.webp';
+import collaborateMDPlatformLogo from '../assets/branding/platform-logos/collaboratemd.webp';
 import dashboard from '../assets/images/dashboard-visual.svg';
 import RevenueSavingsCalculator from '../components/RevenueSavingsCalculator';
 
@@ -219,9 +223,9 @@ export default function Home() {
             </div>
             <div className="hero-trust-logos" aria-label="Trust and security marks">
               <div className="hero-trust-logo-row">
-                <span className="hero-logo-card"><img src={googleLogo} alt="Google" /></span>
-                <span className="hero-logo-card"><img src={trustpilotLogo} alt="Trustpilot" /></span>
-                <span className="hero-logo-card"><img src={hipaaLogo} alt="HIPAA" /></span>
+                <span className="hero-logo-card"><img src={googleLogo} alt="Google" loading="lazy" decoding="async" /></span>
+                <span className="hero-logo-card"><img src={trustpilotLogo} alt="Trustpilot" loading="lazy" decoding="async" /></span>
+                <span className="hero-logo-card"><img src={hipaaLogo} alt="HIPAA" loading="lazy" decoding="async" /></span>
               </div>
             </div>
           </Reveal>
@@ -279,7 +283,7 @@ export default function Home() {
                         <p className="gpa-capability-long">{detail}</p>
                       </div>
                       <div className="gpa-capability-art">
-                        <img src={img} alt={`${service.title} — healthcare professional working in a private medical practice office`} loading="lazy" />
+                        <img decoding="async" src={img} alt={`${service.title} — healthcare professional working in a private medical practice office`} loading="lazy" />
                       </div>
                       <button type="button" className="gpa-capability-plus" aria-label={expanded ? `Collapse ${service.title}` : `Expand ${service.title}`} aria-expanded={expanded}
                         onClick={(event) => {
@@ -335,23 +339,22 @@ export default function Home() {
           </Reveal>
           <div className="gpa-platforms-grid gpa-platforms-logo-grid" aria-label="Healthcare software platforms">
             {[
-              { name: 'Epic', logo: epicPlatformLogo, type: 'Electronic Health Record' },
-              { name: 'eClinicalWorks', logo: ecwPlatformLogo, type: 'Practice & Clinical Systems' },
-              { name: 'AdvancedMD', logo: advancedMDPlatformLogo, type: 'Practice Management' },
-              { name: 'athenahealth', logo: athenaPlatformLogo, type: 'Healthcare Technology' },
-              { name: 'TherapyNotes', logo: therapyNotesPlatformLogo, type: 'Behavioral Health Software' },
-              { name: 'Zanda', logo: zandaPlatformLogo, type: 'Practice Management' },
+              { name: 'Epic', logo: epicPlatformLogo },
+              { name: 'eClinicalWorks', logo: ecwPlatformLogo },
+              { name: 'AdvancedMD', logo: advancedMDPlatformLogo },
+              { name: 'athenahealth', logo: athenaPlatformLogo },
+              { name: 'TherapyNotes', logo: therapyNotesPlatformLogo },
+              { name: 'Zanda', logo: zandaPlatformLogo },
+              { name: 'Office Ally', logo: officeAllyPlatformLogo },
+              { name: 'Cerner', logo: cernerPlatformLogo },
+              { name: 'Kareo', logo: kareoPlatformLogo },
+              { name: 'CollaborateMD', logo: collaborateMDPlatformLogo },
             ].map((platform, index) => (
-              <Reveal key={platform.name} delay={index * 45}>
-                <article className="gpa-platform-logo-card">
+              <Reveal key={platform.name} delay={index * 35}>
+                <article className="gpa-platform-logo-card" aria-label={platform.name}>
                   <div className={`gpa-platform-logo-stage gpa-platform-logo-${platform.name.toLowerCase().replace(/[^a-z]/g, '')}`}>
-                    <img src={platform.logo} alt={`${platform.name} logo`} loading="lazy" />
+                    <img decoding="async" src={platform.logo} alt={`${platform.name} logo`} loading="lazy" />
                   </div>
-                  <div className="gpa-platform-logo-caption">
-                    <strong>{platform.name}</strong>
-                    <span>{platform.type}</span>
-                  </div>
-                  <span className="gpa-platform-logo-accent" aria-hidden="true"><ArrowUpRight size={17} /></span>
                 </article>
               </Reveal>
             ))}
@@ -387,7 +390,7 @@ export default function Home() {
                       onFocus={() => setPortfolioActiveSlot(slot)}
                     >
                       <div className="gpa-portfolio-narrow">
-                        <img src={img} alt={`${service.title} — healthcare professional in a private medical practice office`} loading="lazy" itemProp="image" />
+                        <img decoding="async" src={img} alt={`${service.title} — healthcare professional in a private medical practice office`} loading="lazy" itemProp="image" />
                         <div className="gpa-portfolio-narrow-overlay" aria-hidden="true" />
                         <div className="gpa-portfolio-narrow-text">
                           <span>GPA SOLUTION</span>
@@ -399,7 +402,7 @@ export default function Home() {
                         </Link>
                       </div>
                       <div className="gpa-portfolio-expanded" aria-hidden={!active}>
-                        <img src={img} alt="" loading="lazy" aria-hidden="true" />
+                        <img decoding="async" src={img} alt="" loading="lazy" aria-hidden="true" />
                         <div className="gpa-portfolio-expanded-overlay" aria-hidden="true" />
                         <div className="gpa-portfolio-expanded-text">
                           <span>GPA SOLUTION</span>
@@ -516,7 +519,7 @@ export default function Home() {
             <div className="why-gpa-visual-glow" aria-hidden="true" />
             <div className="why-gpa-visual-ring ring-one" aria-hidden="true" />
             <div className="why-gpa-visual-ring ring-two" aria-hidden="true" />
-            <div className="why-gpa-image-wrap"><img src={stockImages[0]} alt="Healthcare professional consulting in a private medical practice office" loading="lazy" /></div>
+            <div className="why-gpa-image-wrap"><img decoding="async" src={stockImages[0]} alt="Healthcare professional consulting in a private medical practice office" loading="lazy" /></div>
           </Reveal>
         </div>
       </section>
@@ -586,7 +589,7 @@ export default function Home() {
           <Reveal delay={120}>
             <div className="dashboard-frame">
               <div className="dashboard-topline"><span>GPA PERFORMANCE VIEW</span><span><i /> Live workflow</span></div>
-              <img src={dashboard} alt="GPA performance reporting dashboard" />
+              <img src={dashboard} alt="GPA performance reporting dashboard" loading="lazy" decoding="async" />
               <div className="dashboard-overlay">
                 <div><small>Workflow</small><b>Assess → Design → Execute → Improve</b></div>
                 <BarChart3 size={24} />

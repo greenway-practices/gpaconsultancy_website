@@ -1,1 +1,0 @@
-import{j as e}from"./index-Df1i-GKn.js";function c({eyebrow:s,title:i,text:n,align:r="center"}){return e.jsxs("div",{className:`section-heading align-${r}`,children:[e.jsx("span",{className:"eyebrow",children:s}),e.jsx("h2",{children:i}),n&&e.jsx("p",{children:n})]})}export{c as S};

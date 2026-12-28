@@ -113,7 +113,7 @@ const pages = {
 };
 
 function SpecialtyIcon({ src }) {
-  return <img src={src} alt="" aria-hidden="true" />;
+  return <img src={src} alt="" aria-hidden="true" loading="lazy" decoding="async" />;
 }
 
 export default function SpecialtyDetail() {
